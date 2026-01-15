@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="rezervace" class="reservation-bg">
+
+    <!-- POHYBLIVÉ POZADÍ -->
+    <div class="bg-slideshow"></div>
+
+    <!-- TMAVÝ OVERLAY -->
+    <div class="bg-overlay"></div>
+
+    <!-- OBSAH -->
+    <div class="reservation-content">
+
+        <h2>Rezervace pobytu</h2>
+
+        <p class="intro">
+            Rezervujte si pobyt v <strong>Luxury Palace Hotel ★★★★★</strong>  
+            a užijte si dokonalý komfort, relax a prvotřídní služby.
+        </p>
+
+        <form class="reservation-form">
+
+            <h3>Osobní údaje</h3>
+            <input type="text" placeholder="Jméno a příjmení" required>
+            <input type="email" placeholder="Emailová adresa" required>
+            <input type="tel" placeholder="Telefonní číslo">
+
+            <h3>Termín pobytu</h3>
+            <input type="date" required>
+            <input type="date" required>
+
+            <h3>Typ pokoje</h3>
+            <select>
+                <option>Deluxe Room</option>
+                <option>Executive Suite</option>
+                <option>Presidential Suite</option>
+            </select>
+
+            <h3>Doplňkové služby</h3>
+            <div class="extras">
+                <label><input type="checkbox"> Wellness & Spa</label>
+                <label><input type="checkbox"> Gurmánská večeře</label>
+                <label><input type="checkbox"> Transfer z letiště</label>
+                <label><input type="checkbox"> Pozdní check-out</label>
+            </div>
+
+            <textarea placeholder="Speciální přání, alergie, poznámky..."></textarea>
+
+            <button type="submit">Odeslat rezervaci</button>
+
+            <p class="note">
+                Odesláním formuláře souhlasíte se zpracováním osobních údajů.
+            </p>
+
+        </form>
+
+    </div>
+</section>
+
+<style>
+/* ===== REZERVACE POHYBLIVÉ POZADÍ ===== */
+.reservation-bg{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px 5%;
+    overflow:hidden;
+}
+
+/* SLIDESHOW POZADÍ */
+.bg-slideshow{
+    position:absolute;
+    inset:0;
+    background-size:cover;
+    background-position:center;
+    animation:hotelBg 20s infinite;
+    z-index:-2;
+}
+
+@keyframes hotelBg{
+    0%{
+        background-image:url("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb");
+    }
+    33%{
+        background-image:url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+    }
+    66%{
+        background-image:url("https://images.unsplash.com/photo-1578683010236-d716f9a3f461");
+    }
+    100%{
+        background-image:url("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb");
+    }
+}
+
+/* TMAVÝ PŘEKRYV */
+.bg-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+    z-index:-1;
+}
+
+/* OBSAH */
+.reservation-content{
+    width:100%;
+    max-width:750px;
+    text-align:center;
+    color:#fff;
+    animation:fadeIn 1.5s;
+}
+
+.reservation-content h2{
+    font-size:44px;
+    margin-bottom:15px;
+}
+
+.intro{
+    color:#ddd;
+    margin-bottom:40px;
+}
+
+/* FORMULÁŘ */
+.reservation-form{
+    background:rgba(20,20,20,0.9);
+    padding:40px;
+    border-radius:18px;
+    text-align:left;
+}
+
+.reservation-form h3{
+    color:gold;
+    margin:20px 0 10px;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.reservation-form textarea{
+    resize:none;
+    min-height:90px;
+}
+
+.extras{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:10px;
+}
+
+.reservation-form button{
+    width:100%;
+    padding:16px;
+    background:gold;
+    border:none;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:50px;
+    margin-top:20px;
+}
+
+.reservation-form button:hover{
+    background:#fff;
+}
+
+.note{
+    text-align:center;
+    font-size:13px;
+    color:#aaa;
+    mar
+
+</body>
+</html>

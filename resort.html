@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Golden Paradise Resort ★★★★★</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background-color: #f7f7f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url("https://images.unsplash.com/photo-1501117716987-c8e1ecb210b0") center/cover no-repeat;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #bfa45d;
+        }
+
+        .about {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .about div {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .service-box {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .service-box h3 {
+            margin-bottom: 10px;
+            color: #bfa45d;
+        }
+
+        .rooms {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .room {
+            background: white;
+            flex: 1;
+            min-width: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .room img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .room-content {
+            padding: 20px;
+        }
+
+        footer {
+            background: #111;
+            color: #ccc;
+            text-align: center;
+            padding: 40px 10%;
+        }
+
+        footer span {
+            color: #bfa45d;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>Golden Paradise Resort ★★★★★</h1>
+        <p>Luxus, klid a nezapomenutelné zážitky</p>
+    </div>
+</header>
+
+<section>
+    <div class="section-title">
+        <h2>O resortu</h2>
+    </div>
+    <div class="about">
+        <div>
+            <p>
+                Golden Paradise Resort je pětihvězdičkový luxusní resort nacházející se
+                v srdci tropického ráje. Nabízíme prvotřídní služby, soukromí
+                a dokonalý komfort pro nejnáročnější klientelu.
+            </p>
+        </div>
+        <div>
+            <p>
+                Užijte si soukromé pláže, wellness centrum světové úrovně,
+                gurmánskou kuchyni a dechberoucí výhledy.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section style="background:#fff;">
+    <div class="section-title">
+        <h2>Naše služby</h2>
+    </div>
+    <div class="services">
+        <div class="service-box">
+            <h3>Spa & Wellness</h3>
+            <p>Relaxace, masáže a luxusní procedury.</p>
+        </div>
+        <div class="service-box">
+            <h3>Gurmánská restaurace</h3>
+            <p>Špičková kuchyně od michelinských šéfkuchařů.</p>
+        </div>
+        <div class="service-box">
+            <h3>Soukromá pláž</h3>
+            <p>Exkluzivní přístup jen pro hosty resortu.</p>
+        </div>
+        <div class="service-box">
+            <h3>Infinity bazén</h3>
+            <p>Nádherný výhled a maximální komfort.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>Pokoje & Vily</h2>
+    </div>
+    <div class="rooms">
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511" alt="">
+            <div class="room-content">
+                <h3>Luxury Suite</h3>
+                <p>Elegantní apartmá s výhledem na oceán.</p>
+            </div>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2" alt="">
+            <div class="room-content">
+                <h3>Beach Villa</h3>
+                <p>Soukromá vila přímo na pláži.</p>
+            </div>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="">
+            <div class="room-content">
+                <h3>Presidential Suite</h3>
+                <p>Vrchol luxusu a exkluzivity.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 <span>Golden Paradise Resort</span> | Všechna práva vyhrazena</p>
+</footer>
+
+</body>
+</html>
+ 
+</body>
+</html>
